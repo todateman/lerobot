@@ -39,7 +39,7 @@ HF_REPO_ID = "<hf_username>/<dataset_repo_id>"
 def main():
     # Initialize the robot config
     robot_config = SO100FollowerConfig(
-        port="/dev/tty.usbmodem5A460814411", id="my_awesome_follower_arm", use_degrees=True
+        port="/dev/tty.usbmodem5AA90179561", id="my_awesome_follower_arm", use_degrees=True
     )
 
     # Initialize the robot

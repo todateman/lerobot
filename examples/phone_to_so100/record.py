@@ -54,7 +54,7 @@ def main():
     # Create the robot and teleoperator configurations
     camera_config = {"front": OpenCVCameraConfig(index_or_path=0, width=640, height=480, fps=FPS)}
     robot_config = SO100FollowerConfig(
-        port="/dev/tty.usbmodem5A460814411",
+        port="/dev/tty.usbmodem5AA90179561",
         id="my_awesome_follower_arm",
         cameras=camera_config,
         use_degrees=True,
